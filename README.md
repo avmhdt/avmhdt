@@ -55,7 +55,6 @@ Há quatro anos construo sistemas em produção para empresas de trading: servi�
 
 - **Uma plataforma de trading em produção**, projeto de cliente na Authex: serviços Python com FastAPI, asyncio e PostgreSQL/TimescaleDB em Docker. A engine reconstrói todo o seu estado por replay determinístico a partir do banco, e um teste de paridade bloqueia qualquer mudança que faça a operação real divergir do backtest. Cerca de 4.500 testes automatizados.
 - **Uma engine de pairs trading em Rust**, reconstruída do zero em 2026: workspace assíncrono com tokio, PostgreSQL, Prometheus, Grafana e Loki, implantada na GCP.
-- **Microsserviços de ML na Odum Research**: ingestão de dados, engenharia de features e treinamento de modelos, com CI/CD e meta de 90% de cobertura de testes.
 
 **Formação:** Bacharel em Ciência da Computação pela UFJF. Meu TCC resolveu escoamentos de Navier–Stokes induzidos por calor e campos magnéticos com métodos ADI de diferenças finitas ([código](https://github.com/avmhdt/Navier-Stokes-Natural-Convection-MHD), em C). Português nativo, inglês fluente.
 
