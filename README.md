@@ -19,7 +19,6 @@ For four years I've built production systems for trading firms: real-time servic
 
 - **A production trading platform**, client work at Authex. Python services with FastAPI, asyncio and PostgreSQL/TimescaleDB, running in Docker. The engine rebuilds its whole state by deterministic replay from the database, and a parity test gate blocks any change that would make live trading diverge from the backtest. About 4,500 automated tests.
 - **A Rust pairs-trading engine**, a 2026 rebuild from scratch: an async tokio workspace with PostgreSQL and Prometheus, Grafana and Loki, deployed on GCP.
-- **ML microservices at Odum Research**: data ingestion, feature engineering and model training, with CI/CD and a 90% test-coverage target.
 
 ## Tools
 
