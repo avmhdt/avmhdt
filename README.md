@@ -30,7 +30,7 @@ BSc in Computer Science from UFJF. My thesis solved Navier–Stokes flows driven
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/jos%C3%A9-c-63045a103/)
+[LinkedIn](https://www.linkedin.com/in/josescarvalho/)
 
 <details>
 <summary><b>Em português</b></summary>
@@ -57,6 +57,6 @@ Há quatro anos construo sistemas em produção para empresas de trading: servi�
 
 **Formação:** Bacharel em Ciência da Computação pela UFJF. Meu TCC resolveu escoamentos de Navier–Stokes induzidos por calor e campos magnéticos com métodos ADI de diferenças finitas ([código](https://github.com/avmhdt/Navier-Stokes-Natural-Convection-MHD), em C). Português nativo, inglês fluente.
 
-**Contato:** [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-c-63045a103/)
+**Contato:** [LinkedIn](https://www.linkedin.com/in/josescarvalho/)
 
 </details>
